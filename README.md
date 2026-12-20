@@ -21,3 +21,4 @@ A simple Android app for managing daily tasks, built with Kotlin and Jetpack Com
 - Kotlin
 - Jetpack Compose
 - Material 3
+<img width="1080" height="2400" alt="3caa2ab9-dab1-493b-ad6e-1e60a291be37" src="https://github.com/user-attachments/assets/ebdaf677-b8ee-4110-b107-782cb6491183" />
